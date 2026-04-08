@@ -1,0 +1,16 @@
+{
+  "name": "disturbed-director-desert-nod9v",
+  "productName": "disturbed-director-desert-nod9v",
+  "description": "My Electron application description",
+  "keywords": [],
+  "main": "./main.js",
+  "version": "1.0.0",
+  "author": "1015713",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "40.1.0"
+  }
+}

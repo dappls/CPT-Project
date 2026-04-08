@@ -1,0 +1,126 @@
+body {
+    background-color: aliceblue;
+}
+
+.assignment {
+  position: relative;
+  width: 80%;
+  margin: 20px auto;
+  padding: 20px;
+  border: 3px solid black;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.assignment h2 {
+  margin: 0 0 10px 0;
+  font-size: 28px;
+}
+
+.assignment .rubric {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.assignment .date {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+.assignment-check {
+  position: absolute;
+  bottom: 2%;
+  right: 2%;
+  width: 28px;
+  height: 28px;
+  appearance: none;
+  border: 3px solid #48483d;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.assignment-check:hover {
+  transform: scale(1.1);
+}
+
+.assignment-check:checked {
+  background-color: #48483d;
+  border-color: #48483d;
+}
+
+.assignment-check:checked::after {
+  content: "✓";
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  position: absolute;
+  top: 1px;
+  left: 3px;
+}
+
+.assignment.completed h2,
+.assignment.completed .rubric,
+.assignment.completed .date {
+  text-decoration: line-through;
+  opacity: 0.5;
+  transition: 0.3s ease;
+}
+
+.btn-plus {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+  bottom: 2%;
+  left: 2%;
+}
+
+.btn-plus:hover {
+  background-color: #45a049;
+  transform: scale(1.1);
+}
+
+.btn-plus:active {
+  transform: scale(0.95);
+}
+
+.btn-delete {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background-color: #e53935;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+  right: 90vw;
+  bottom: 2%;
+  right: 2%;
+}
+
+.btn-delete:hover {
+  background-color: #c62828;
+  transform: scale(1.1);
+}
+
+.btn-delete:active {
+  transform: scale(0.95);
+}
