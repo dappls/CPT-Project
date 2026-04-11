@@ -1,4 +1,4 @@
-// Modules to control application life and create native browser window
+// Modules to control application life and create native browser windo
 const { app, BrowserWindow } = require('electron')
 const path = require('node:path')
 
